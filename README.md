@@ -1,31 +1,28 @@
-# Awesome Egypt Travel [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel)
+# Awesome Egypt Travel
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Official & Planning](#official-planning)
+- [Transportation](#transportation)
+- [Destinations & Regions](#destinations-regions)
+  - [Cairo & Giza](#cairo-giza)
+  - [Luxor & Aswan (Nile Valley)](#luxor-aswan-nile-valley)
+  - [Alexandria & Mediterranean Coast](#alexandria-mediterranean-coast)
+  - [Red Sea & Sinai Peninsula](#red-sea-sinai-peninsula)
+- [Safety & Practical Etiquette](#safety-practical-etiquette)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for traveling in Egypt, covering official government portals, transport, regional antiquities, Nile cruises, and Red Sea coast guides.
 
 Egypt is a timeless North African destination bridging the Mediterranean and the Red Sea, renowned for its ancient Pharaonic monuments, the Nile River valley, and desert heritage. This list is intended for archaeological explorers, cultural historians, desert trekkers, and scuba diving enthusiasts.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Official & Planning](#official--planning)
-- [Transportation](#transportation)
-- [Destinations & Regions](#destinations--regions)
-  - [Cairo & Giza](#cairo--giza)
-  - [Luxor & Aswan (Nile Valley)](#luxor--aswan-nile-valley)
-  - [Alexandria & Mediterranean Coast](#alexandria--mediterranean-coast)
-  - [Red Sea & Sinai Peninsula](#red-sea--sinai-peninsula)
-- [Safety & Practical Etiquette](#safety--practical-etiquette)
-- [Related Awesome Lists](#related-awesome-lists)
-- [Contribute](#contribute)
-- [License](#license)
 
 ## Official & Planning
 
@@ -83,7 +80,7 @@ Practical advice on health precautions, local clothing norms, currency handling,
 - [awesome-denmark-travel](https://github.com/awelist/awesome-denmark-travel)
 - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
 - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
